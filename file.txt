@@ -1,1 +1,3 @@
 hello my name is mutakeen and this is my first file for git practice 
+let me change some things first 
+its important to  practice git git
