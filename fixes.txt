@@ -1,1 +1,3 @@
 i am a fix file which will be used to fix the bug
+one more fix 
+one more bug detected and fixed 
