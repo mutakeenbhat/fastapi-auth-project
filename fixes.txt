@@ -1,8 +1,0 @@
-i am a fix file which will be used to fix the bug
-one more fix 
-one more bug detected and fixed 
-another bug fix done 
-last bug fix done
-bug fixed 
-5th bug 
-another fix for pink mode 
